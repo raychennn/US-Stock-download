@@ -1,0 +1,2 @@
+"""USS — US Stocks OHLCV Data Warehouse"""
+__version__ = "0.1.0"

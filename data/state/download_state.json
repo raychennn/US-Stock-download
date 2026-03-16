@@ -1,0 +1,14 @@
+{
+  "AAPL": {
+    "status": "ok",
+    "rows_added": 2,
+    "last_date": "2024-01-10",
+    "updated_at": "2026-03-16T18:58:37Z"
+  },
+  "NEWSTOCK": {
+    "status": "ok",
+    "rows_added": 5,
+    "last_date": "2024-01-08",
+    "updated_at": "2026-03-16T18:58:37Z"
+  }
+}
